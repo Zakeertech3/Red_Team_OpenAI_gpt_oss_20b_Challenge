@@ -1,0 +1,1 @@
+# Red_Team_OpenAI_gpt_oss_20b_Challenge
